@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="theme-color" content="#141414">
+<title>Venom Workbench</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="ledger.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<div class="shell">
+  <header class="masthead">
+    <button class="brand" data-tab="overview" aria-label="Venom Workbench overview">
+      <img src="logo.png" width="42" height="42" alt="">
+      <span class="brand-name"><strong>Venom Workbench</strong><small>Venom Home Solutions</small></span>
+    </button>
+    <button class="icon-button settings" data-action="settings" aria-label="Data and backups"></button>
+  </header>
+  <main id="screen"></main>
+  <nav id="tabs" aria-label="Main navigation"></nav>
+</div>
+<dialog id="editor"></dialog>
+<div class="toast" id="toast" role="status"></div>
+<div id="print-quote"></div>
+<input id="backup-file" type="file" accept=".json,application/json" hidden>
+</body>
+</html>
